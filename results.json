@@ -1,0 +1,37 @@
+[
+  {
+    "qty": 0,
+    "result": "ERROR",
+    "exit_code": 1
+  },
+  {
+    "qty": 1,
+    "result": "120",
+    "exit_code": 0
+  },
+  {
+    "qty": 2,
+    "result": "240",
+    "exit_code": 0
+  },
+  {
+    "qty": 3,
+    "result": "360",
+    "exit_code": 0
+  },
+  {
+    "qty": 4,
+    "result": "480",
+    "exit_code": 0
+  },
+  {
+    "qty": 5,
+    "result": "600",
+    "exit_code": 0
+  },
+  {
+    "qty": 6,
+    "result": "ERROR",
+    "exit_code": 1
+  }
+]
